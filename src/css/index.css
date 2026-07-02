@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-admin-primary: #166534;
+  --color-admin-dark: #14532d;
+  --color-admin-accent: #0f2d1a;
+  --color-admin-light: #f0fdf4;
+
+  --color-client-primary: #0d9488;
+  --color-client-dark: #0f766e;
+  --color-client-accent: #115e59;
+  --color-client-light: #f0fdfa;
+}
+
+/* Defensive fallback styling to ensure buttons are never transparent with white text */
+.bg-client-primary {
+  background-color: #0d9488 !important;
+}
+.hover\:bg-client-dark:hover {
+  background-color: #0f766e !important;
+}
+.bg-admin-primary {
+  background-color: #166534 !important;
+}
+.hover\:bg-admin-dark:hover {
+  background-color: #14532d !important;
+}
